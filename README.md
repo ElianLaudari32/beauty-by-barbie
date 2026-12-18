@@ -61,7 +61,10 @@ No requiere instalación. Descargá el repositorio y abrí `index.html` en el na
 
 ```
 beauty-by-barbie/
-├── index.html      # El sitio completo (HTML, CSS, JS e imágenes)
+├── index.html      # Estructura de la página
+├── css/style.css   # Estilos
+├── js/main.js      # Lógica: galería, catálogo de productos, reserva por WhatsApp
+├── images/         # Fotos de resultados, productos y portada
 ├── README.md
 ├── TIMELOG.md      # Horas por etapa y metodología
 └── CHANGELOG.md    # Versiones y cambios

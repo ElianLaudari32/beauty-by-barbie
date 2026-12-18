@@ -5,6 +5,7 @@ Registro de versiones de Beauty by Barbie. Las fechas son aproximadas (mes) salv
 ## [2.0] – nov/dic 2026
 
 ### Cambiado
+- Código reorganizado para el repositorio: el CSS, el JavaScript y las imágenes pasaron de estar dentro de un único HTML a archivos propios (`css/`, `js/` e `images/`) (17/12/2026). No cambia el aspecto ni el comportamiento del sitio.
 - Actualización del número de WhatsApp en todo el sitio.
 - Actualización de precios de productos.
 - Tarjetas de tratamientos de 1080×1080 con nueva tipografía, para redes sociales.
